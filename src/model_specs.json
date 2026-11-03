@@ -1,0 +1,75 @@
+{
+  "base": [
+    {
+      "name": "lgb_ratios_l31",
+      "kind": "lgb",
+      "features": "ratios",
+      "top_k": null,
+      "params": {
+        "num_leaves": 31,
+        "n_estimators": 350,
+        "min_child_samples": 50,
+        "reg_lambda": 30,
+        "reg_alpha": 1,
+        "colsample_bytree": 0.8,
+        "subsample": 0.85,
+        "subsample_freq": 1
+      },
+      "native_category": true
+    },
+    {
+      "name": "extra_sector",
+      "kind": "et",
+      "features": "sector",
+      "top_k": null,
+      "params": {
+        "n_estimators": 450,
+        "min_samples_leaf": 6,
+        "max_features": 0.6,
+        "class_weight": "balanced"
+      },
+      "impute": true
+    },
+    {
+      "name": "cat_raw",
+      "kind": "cat",
+      "features": "raw",
+      "top_k": null,
+      "params": {
+        "depth": 5,
+        "iterations": 650,
+        "l2_leaf_reg": 15
+      }
+    }
+  ],
+  "rf": {
+    "name": "rf_ratios_leaf3",
+    "kind": "rf",
+    "features": "ratios",
+    "top_k": null,
+    "params": {
+      "n_estimators": 350,
+      "min_samples_leaf": 3,
+      "max_features": 0.5,
+      "max_samples": 0.85,
+      "class_weight": "balanced_subsample",
+      "criterion": "entropy"
+    },
+    "impute": true
+  },
+  "dedup": {
+    "name": "rf_dedup_02",
+    "kind": "rf",
+    "view": "dedup",
+    "quantile": false,
+    "top": null,
+    "params": {
+      "n_estimators": 450,
+      "min_samples_leaf": 8,
+      "max_features": 0.4,
+      "max_samples": 0.85,
+      "class_weight": "balanced_subsample",
+      "criterion": "entropy"
+    }
+  }
+}

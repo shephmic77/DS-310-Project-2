@@ -1,0 +1,14 @@
+.local-backup/
+Final_Submission/
+development/Versions.zip
+models/*
+!models/README.md
+reproduced/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.log

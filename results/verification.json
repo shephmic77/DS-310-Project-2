@@ -1,0 +1,14 @@
+{
+  "notebook_schema_valid": true,
+  "executed_code_cells": 16,
+  "input_hashes_match": true,
+  "rows": 1488,
+  "official_order_matches": true,
+  "continuous_scores": true,
+  "one_submission": true,
+  "fresh_process_offline_saved_model_scores_match": true,
+  "final_mode": "tabicl_blend",
+  "submission_sha256": "a1470707a9a0749f2a281850b00f5c994c2814dacf1aebdf498de2381b24a4f7",
+  "v7_public_score": null,
+  "minimum_074_verified": false
+}

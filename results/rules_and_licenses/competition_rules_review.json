@@ -1,0 +1,26 @@
+{
+  "source": "Competition rules pasted by user in this chat, November 1 2026",
+  "competition_specific": [
+    "Do not cheat",
+    "Apply yourself",
+    "Have fun"
+  ],
+  "applicable_constraints": [
+    "No hand labeling or human prediction of validation/test records",
+    "One Kaggle account; obey team-size and daily-submission limits",
+    "No private competition-code or data sharing outside the team",
+    "Open-source submission code must have an OSI-approved license without commercial-use restrictions",
+    "Private leaderboard determines final standings"
+  ],
+  "pretrained_review": {
+    "code_license": "BSD-3-Clause",
+    "model_card_license": "BSD-3-Clause",
+    "checkpoint_repo": "jingang/TabICL",
+    "checkpoint_revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+    "code_license_url": "https://github.com/soda-inria/tabicl/blob/main/LICENSE",
+    "model_card_url": "https://huggingface.co/jingang/TabICL",
+    "data_handling": "All competition data remain local; only public weights downloaded; implicit tokens and telemetry disabled",
+    "interpretation": "No pretrained-model prohibition appears in supplied rules. Permissive code and weight licenses reviewed; no outside stock outcomes used. This is not an organizer approval."
+  },
+  "account_actions": false
+}

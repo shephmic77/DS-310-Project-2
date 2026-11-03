@@ -1,0 +1,9 @@
+{
+  "public_roc_auc": 0.73972,
+  "public_rank_in_screenshot": 1,
+  "screenshot_date": "2026-11-01",
+  "team": "Team9",
+  "submissions": 7,
+  "private_result": null,
+  "note": "Public snapshot only. The original training logs predate the measured v7 score and are retained unchanged."
+}

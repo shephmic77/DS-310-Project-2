@@ -1,0 +1,21 @@
+{
+  "shortlist": [
+    {
+      "name": "rf_derived_leaf3",
+      "kind": "rf",
+      "auc": 0.7142597209909942,
+      "gain": 0.00019629668971221648,
+      "weight": 0.3,
+      "seconds": 34.2
+    },
+    {
+      "name": "et_derived_leaf8",
+      "kind": "et",
+      "auc": 0.7142279240202063,
+      "gain": 0.0001644997189242936,
+      "weight": 0.1,
+      "seconds": 18.8
+    }
+  ],
+  "gate": "At least +0.001 mean AUC gain and >=3/5 wins on both confirmation and robustness schedules; no claim about absolute Kaggle score."
+}

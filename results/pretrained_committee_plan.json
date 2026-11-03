@@ -1,0 +1,14 @@
+{
+  "views": [
+    "raw",
+    "pruned"
+  ],
+  "view_weights": [
+    0.5,
+    0.5
+  ],
+  "outer_v4_weight": 0.4,
+  "outer_pretrained_weight": 0.6,
+  "gate": "Same >=0.002 confirmation, >=0.0015 robustness, >=4 improving folds on each",
+  "timing": "Declared after both screening weights froze at 0.6, before pruned confirmation and robustness results completed; raw results already observed. Adaptive development, not independent testing."
+}

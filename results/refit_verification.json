@@ -1,0 +1,13 @@
+{
+  "rows": 1488,
+  "max_absolute_score_difference": 0.0213566151779718,
+  "matches_original_within_1e_6": false,
+  "submission_sha256": "a1470707a9a0749f2a281850b00f5c994c2814dacf1aebdf498de2381b24a4f7",
+  "mode": "refit_selected_recipe",
+  "tree_fits_retrained": 25,
+  "tabicl_fits_rebuilt": 5,
+  "rows_differing_above_1e_6": 105,
+  "unique_feature_patterns_in_differing_rows": 1,
+  "observed_numeric_values_per_differing_row": 0,
+  "note": "All differing records share the same predictors and Financial Services sector, with every numeric input missing. Original TabICL means split into two scores about 2.2e-8 apart. Rank blending magnified small numerical differences. The tree reference matched exactly. Tree and TabICL stages ran in separate processes after correcting a local package path."
+}

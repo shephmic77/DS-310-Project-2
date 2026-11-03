@@ -1,0 +1,160 @@
+{
+  "configurations": 9,
+  "confirmed_recipes": 2,
+  "selected": {
+    "baseline_auc": 0.7139606769237957,
+    "candidate_auc": 0.718538236944528,
+    "gain": 0.004577560020732285,
+    "fold_gains": [
+      0.0071927083333332975,
+      -0.0015156249999999094,
+      0.0015544041450776813,
+      0.003966265865063323,
+      0.011690046760187034
+    ],
+    "positive_folds": 4
+  },
+  "robustness": {
+    "baseline_auc": 0.7202053177382399,
+    "candidate_auc": 0.7217909079168701,
+    "gain": 0.0015855901786301584,
+    "fold_gains": [
+      -0.01758854166666657,
+      0.005046874999999895,
+      0.004113989637305693,
+      0.009592100868403564,
+      0.006763527054108209
+    ],
+    "positive_folds": 4
+  },
+  "use_new": true,
+  "weight": 0.6,
+  "v4_public_user_reported": 0.73632,
+  "v5_public_user_reported": 0.73558,
+  "v6_public_user_reported": 0.73414,
+  "v7_public_score": null,
+  "target_minimum": 0.74,
+  "confidence_in_absolute_074": "Not established; requires actual Kaggle evaluation.",
+  "submission_sha256": "a1470707a9a0749f2a281850b00f5c994c2814dacf1aebdf498de2381b24a4f7",
+  "additional_kaggle_rules_verified": false,
+  "pretrained_studies": [
+    {
+      "label": "raw",
+      "folder": "tabicl_study",
+      "confirmation": {
+        "baseline_auc": 0.7139606769237957,
+        "candidate_auc": 0.7169923646623991,
+        "gain": 0.003031687738603317,
+        "fold_gains": [
+          0.001161458333333365,
+          -0.00043749999999997957,
+          0.0015336787564768084,
+          0.0022492902471609177,
+          0.010651511356045473
+        ],
+        "positive_folds": 4
+      },
+      "robustness": {
+        "baseline_auc": 0.7202053177382399,
+        "candidate_auc": 0.7232358605163695,
+        "gain": 0.0030305427781296412,
+        "fold_gains": [
+          -0.01598437499999994,
+          0.006630208333333165,
+          0.0072901554404144475,
+          0.008443971275885254,
+          0.00877275384101528
+        ],
+        "positive_folds": 4
+      },
+      "weight": 0.6,
+      "passed": true,
+      "minimum_074_verified": false,
+      "views": [
+        "raw"
+      ]
+    },
+    {
+      "label": "pruned",
+      "folder": "tabicl_pruned_study",
+      "confirmation": {
+        "baseline_auc": 0.7139606769237957,
+        "candidate_auc": 0.718538236944528,
+        "gain": 0.004577560020732285,
+        "fold_gains": [
+          0.0071927083333332975,
+          -0.0015156249999999094,
+          0.0015544041450776813,
+          0.003966265865063323,
+          0.011690046760187034
+        ],
+        "positive_folds": 4
+      },
+      "robustness": {
+        "baseline_auc": 0.7202053177382399,
+        "candidate_auc": 0.7217909079168701,
+        "gain": 0.0015855901786301584,
+        "fold_gains": [
+          -0.01758854166666657,
+          0.005046874999999895,
+          0.004113989637305693,
+          0.009592100868403564,
+          0.006763527054108209
+        ],
+        "positive_folds": 4
+      },
+      "weight": 0.6,
+      "passed": true,
+      "minimum_074_verified": false,
+      "views": [
+        "pruned"
+      ]
+    },
+    {
+      "label": "equal_view_ensemble",
+      "folder": null,
+      "confirmation": {
+        "baseline_auc": 0.7139606769237957,
+        "candidate_auc": 0.7176275090011629,
+        "gain": 0.0036668320773671327,
+        "fold_gains": [
+          0.003953125000000002,
+          -0.0008749999999999591,
+          0.0012279792746113793,
+          0.0030321058784233967,
+          0.010995950233800844
+        ],
+        "positive_folds": 4
+      },
+      "robustness": {
+        "baseline_auc": 0.7202053177382399,
+        "candidate_auc": 0.7226613864927609,
+        "gain": 0.0024560687545211344,
+        "fold_gains": [
+          -0.01751041666666664,
+          0.005817708333333393,
+          0.006777202072538957,
+          0.00952425684702729,
+          0.007671593186372672
+        ],
+        "positive_folds": 4
+      },
+      "weight": 0.6,
+      "passed": true,
+      "views": [
+        "raw",
+        "pruned"
+      ]
+    }
+  ],
+  "final_mode": "tabicl_blend",
+  "pretrained_view": "pruned",
+  "pretrained_views": [
+    "pruned"
+  ],
+  "competition_rules_reviewed_from_user_text": true,
+  "pretrained_code_license": "BSD-3-Clause",
+  "pretrained_weights_license": "BSD-3-Clause",
+  "local_inference_only": true,
+  "minimum_074_verified": false
+}

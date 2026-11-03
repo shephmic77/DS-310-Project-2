@@ -1,0 +1,19 @@
+{
+  "tabicl": "2.2.0",
+  "torch": "2.9.1+cpu",
+  "einops": "0.8.2",
+  "psutil": "7.2.2",
+  "tqdm": "4.70.1",
+  "fsspec": "2026.9.0",
+  "filelock": "4.2.6",
+  "typing-extensions": "4.16.0",
+  "networkx": "3.7",
+  "sympy": "1.14.0",
+  "jinja2": "3.1.6",
+  "mpmath": "1.4.1",
+  "MarkupSafe": "3.0.4",
+  "requests": "2.34.2",
+  "urllib3": "2.8.0",
+  "charset-normalizer": "3.5.2",
+  "huggingface-hub": "0.36.0"
+}
