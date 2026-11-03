@@ -4,6 +4,14 @@
   "screenshot_date": "2026-11-01",
   "team": "Team9",
   "submissions": 7,
-  "private_result": null,
-  "note": "Public snapshot only. The original training logs predate the measured v7 score and are retained unchanged."
+  "private_result": {
+    "rank": 3,
+    "roc_auc": 0.68665,
+    "screenshot_date": "2026-11-02",
+    "entries": 8,
+    "competition_completed": true,
+    "evidence": "report/private_leaderboard_881.png",
+    "submission_file": null
+  },
+  "note": "Public result is the November 1 snapshot after seven submissions. Final private team result is shown in the November 2 screenshot with eight entries. The private screenshot does not identify the selected submission file. Original training logs are retained unchanged."
 }

@@ -8,16 +8,20 @@ The goal was to predict whether a stock should be bought at the start of the yea
 
 | Result | Value |
 | --- | ---: |
+| Final private rank | **3** |
+| Private Kaggle ROC AUC | **0.68665** |
 | Public Kaggle ROC AUC | **0.73972** |
 | Public rank in the saved screenshot | **1** |
-| Kaggle submissions | 7 |
+| Entries in final private screenshot | 8 |
 | Training rows | 3,459 |
 | Test rows | 1,488 |
 | Supplied predictor columns | 222 |
 
-The screenshot was taken on November 1, 2026. It records the public rank at that time. The private score and rank are not established by these files. The public leaderboard used about 71% of the test data and the private leaderboard used the other 29%.
+Team9 finished **3rd on the private leaderboard with ROC AUC 0.68665**. The November 2, 2026 screenshot shows the completed competition and final standings. The earlier November 1 screenshot records public rank 1 with ROC AUC 0.73972 after seven submissions. The final private screenshot shows eight entries. The public leaderboard used about 71% of the test data and the private leaderboard used the other 29%. The private result is the final team result; this screenshot does not identify which submission produced it.
 
 [Read the report](report/classification_report.pdf) or [open the final notebook](analysis/classification_analysis.ipynb).
+
+![Final private leaderboard](report/private_leaderboard_881.png)
 
 ![Public leaderboard snapshot](report/leaderboard_873.png)
 
