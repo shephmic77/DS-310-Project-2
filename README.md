@@ -2,6 +2,8 @@
 
 A classification project completed for DS 310 at Penn State in Fall 2026.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=ds310project2)
+
 The goal was to predict whether a stock should be bought at the start of the year based on financial data. I compared tree models, financial features, and a pretrained tabular classifier, then combined their scores.
 
 ## Final Result
